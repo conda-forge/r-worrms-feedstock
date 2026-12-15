@@ -3,7 +3,7 @@
 
 package:
   name: r-worrms
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 32b918f921a318078712ce6647e1b19cd7a9c550df8c37cb3d839277431fb9ad
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   script: R CMD INSTALL --build .
   rpaths:
